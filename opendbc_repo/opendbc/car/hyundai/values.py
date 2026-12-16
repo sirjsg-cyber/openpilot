@@ -35,7 +35,7 @@ class CarControllerParams:
       self.STEER_DELTA_DOWN = 3
 
     elif CP.carFingerprint == CAR.KIA_NIRO_PHEV:
-      self.STEER_MAX = 300  # user-requested, within panda HYUNDAI_STEERING_LIMITS max 384
+      self.STEER_MAX = 340  # user-requested, within panda HYUNDAI_STEERING_LIMITS max 384
 
     # To determine the limit for your car, find the maximum value that the stock LKAS will request.
     # If the max stock LKAS request is <384, add your car to this list.
