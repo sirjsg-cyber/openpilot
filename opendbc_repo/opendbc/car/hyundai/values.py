@@ -472,7 +472,7 @@ class CAR(Platforms):
       HyundaiCarDocs("Kia Niro Plug-in Hybrid 2020", car_parts=CarParts.common([CarHarness.hyundai_d])),
     ],
     KIA_NIRO_EV.specs,
-    flags=HyundaiFlags.MANDO_RADAR | HyundaiFlags.HYBRID | HyundaiFlags.UNSUPPORTED_LONGITUDINAL,
+    flags=HyundaiFlags.MANDO_RADAR | HyundaiFlags.HYBRID,
   )
   KIA_NIRO_PHEV_2022 = HyundaiPlatformConfig(
     [
